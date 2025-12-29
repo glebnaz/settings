@@ -1,0 +1,105 @@
+{
+  "icon_theme": "Colored Zed Icons Theme Dark",
+  "base_keymap": "JetBrains",
+
+  "theme": {
+    "mode": "system",
+    "dark": "Catppuccin Macchiato (green)",
+    "light": "Catppuccin Macchiato (green)",
+  },
+
+  "buffer_font_family": "Fira Code",
+  "buffer_font_size": 15,
+  "buffer_line_height": "comfortable",
+
+  "ui_font_family": ".SystemUIFont",
+  "ui_font_size": 15,
+
+  "tab_size": 2,
+  "wrap_guides": [100],
+  "colorize_brackets": true,
+
+  "format_on_save": "on",
+  "formatter": "auto",
+  "use_on_type_format": true,
+
+  "hover_popover_enabled": true,
+  "hover_popover_delay": 250,
+
+  "inlay_hints": {
+    "enabled": true,
+    "show_type_hints": true,
+    "show_parameter_hints": true,
+    "show_other_hints": true,
+    "show_background": false,
+  },
+
+  "diagnostics": {
+    "inline": {
+      "enabled": true,
+      "padding": 4,
+      "min_column": 0,
+      "max_severity": null,
+    },
+  },
+
+  "git": {
+    "inline_blame": {
+      "enabled": true,
+      "delay_ms": 250,
+      "min_column": 0,
+      "padding": 7,
+      "show_commit_summary": true,
+    },
+  },
+
+  "terminal": {
+    "dock": "bottom",
+    "font_family": "Fira Code",
+    "font_size": 14,
+    "shell": {
+      "with_arguments": {
+        "program": "/bin/zsh",
+        "args": [],
+      },
+    },
+  },
+
+  "languages": {
+    "Go": {
+      "language_servers": ["gopls", "..."],
+      "formatter": "language_server",
+      "format_on_save": "on",
+      "tab_size": 4,
+      "preferred_line_length": 100,
+    },
+
+    "YAML": {
+      "tab_size": 2,
+      "preferred_line_length": 120,
+      "soft_wrap": "editor_width",
+    },
+
+    "Markdown": {
+      "soft_wrap": "editor_width",
+      "preferred_line_length": 100,
+    },
+  },
+
+  "lsp": {
+    "gopls": {
+      "settings": {
+        "gofumpt": true,
+        "staticcheck": true,
+        "completeUnimported": true,
+        "usePlaceholders": true,
+        "analyses": {
+          "nilness": true,
+          "unusedparams": true,
+          "unusedwrite": true,
+          "shadow": true,
+        },
+      },
+    },
+  },
+}
