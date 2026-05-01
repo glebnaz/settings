@@ -1,4 +1,4 @@
-# dotfiles
+# settings
 
 A one-command macOS (Apple Silicon) setup for Go development.
 Installs CLI tooling, fonts, Ghostty, Zed, Oh My Zsh + Powerlevel10k, and
@@ -7,8 +7,8 @@ symlinks all configs from this repo to `~`.
 ## Quick start
 
 ```bash
-git clone https://github.com/<username>/dotfiles.git ~/dotfiles
-cd ~/dotfiles
+git clone git@github.com:glebnaz/settings.git ~/settings
+cd ~/settings
 make install
 ```
 
@@ -71,15 +71,15 @@ backed up to `~/.dotfiles-backup/<timestamp>/` before being replaced.
 Because configs are **symlinks**, edits in this repo apply immediately:
 
 ```bash
-cd ~/dotfiles
+cd ~/settings
 git pull        # new configs are picked up automatically
 make update     # also upgrades brew packages
 ```
 
-## Reinstalling on a machine that already has zsh / dotfiles
+## Reinstalling on a machine that already has zsh / configs
 
 ```bash
-cd ~/dotfiles
+cd ~/settings
 make reinstall
 ```
 
@@ -90,7 +90,7 @@ Nothing is deleted — you can always restore the backup.
 ## Repository layout
 
 ```
-dotfiles/
+settings/
 ├── Makefile                  # entry point
 ├── install.sh                # main installer
 ├── Brewfile                  # all brew deps
@@ -103,6 +103,7 @@ dotfiles/
 │       ├── settings.json
 │       ├── keymap.json
 │       └── tasks.json
+├── CLAUDE.md                 # context for Claude Code
 └── README.md
 ```
 
