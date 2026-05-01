@@ -4,11 +4,12 @@
 
   "theme": {
     "mode": "system",
-    "dark": "Catppuccin Macchiato (green)",
-    "light": "Catppuccin Macchiato (green)",
+    "dark": "Catppuccin Macchiato",
+    "light": "Catppuccin Latte"
   },
 
-  "buffer_font_family": "Fira Code",
+  "buffer_font_family": "FiraCode Nerd Font",
+  "buffer_font_features": { "calt": true },
   "buffer_font_size": 15,
   "buffer_line_height": "comfortable",
 
@@ -31,7 +32,7 @@
     "show_type_hints": true,
     "show_parameter_hints": true,
     "show_other_hints": true,
-    "show_background": false,
+    "show_background": false
   },
 
   "diagnostics": {
@@ -39,8 +40,8 @@
       "enabled": true,
       "padding": 4,
       "min_column": 0,
-      "max_severity": null,
-    },
+      "max_severity": null
+    }
   },
 
   "git": {
@@ -49,20 +50,20 @@
       "delay_ms": 250,
       "min_column": 0,
       "padding": 7,
-      "show_commit_summary": true,
-    },
+      "show_commit_summary": true
+    }
   },
 
   "terminal": {
     "dock": "bottom",
-    "font_family": "Fira Code",
+    "font_family": "FiraCode Nerd Font",
     "font_size": 14,
     "shell": {
       "with_arguments": {
         "program": "/bin/zsh",
-        "args": [],
-      },
-    },
+        "args": ["-l"]
+      }
+    }
   },
 
   "languages": {
@@ -72,18 +73,24 @@
       "format_on_save": "on",
       "tab_size": 4,
       "preferred_line_length": 100,
+      "inlay_hints": {
+        "enabled": true,
+        "show_type_hints": true,
+        "show_parameter_hints": true,
+        "show_other_hints": true
+      }
     },
 
     "YAML": {
       "tab_size": 2,
       "preferred_line_length": 120,
-      "soft_wrap": "editor_width",
+      "soft_wrap": "editor_width"
     },
 
     "Markdown": {
       "soft_wrap": "editor_width",
-      "preferred_line_length": 100,
-    },
+      "preferred_line_length": 100
+    }
   },
 
   "lsp": {
@@ -98,8 +105,19 @@
           "unusedparams": true,
           "unusedwrite": true,
           "shadow": true,
+          "fieldalignment": true,
+          "useany": true
         },
-      },
-    },
-  },
+        "hints": {
+          "assignVariableTypes": true,
+          "compositeLiteralFields": true,
+          "compositeLiteralTypes": true,
+          "constantValues": true,
+          "functionTypeParameters": true,
+          "parameterNames": true,
+          "rangeVariableTypes": true
+        }
+      }
+    }
+  }
 }

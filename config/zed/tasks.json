@@ -1,0 +1,53 @@
+[
+  {
+    "label": "Go: test current file",
+    "command": "go test -v -count=1 ./$ZED_RELATIVE_FILE/..",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Go: test current function",
+    "command": "go test -v -count=1 -run '^${ZED_SYMBOL}$' ./...",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Go: test all (./...)",
+    "command": "go test -count=1 ./...",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Go: test with race",
+    "command": "go test -race -count=1 ./...",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Go: build",
+    "command": "go build ./...",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Go: lint (golangci-lint)",
+    "command": "golangci-lint run ./...",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Go: mod tidy",
+    "command": "go mod tidy",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "reveal": "always"
+  }
+]

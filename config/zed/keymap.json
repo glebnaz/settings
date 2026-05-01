@@ -1,0 +1,27 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-b": "editor::GoToDefinition",
+      "f12": "editor::GoToDefinition",
+      "cmd-alt-b": "editor::GoToImplementation",
+      "alt-f7": "editor::FindAllReferences",
+      "shift-f6": "editor::Rename",
+      "cmd-alt-left": "pane::GoBack",
+      "cmd-alt-right": "pane::GoForward",
+      "cmd-f12": "outline::Toggle",
+      "ctrl-shift-r": "task::Spawn",
+      "ctrl-r": "task::Rerun"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "cmd-b": "editor::GoToDefinition",
+      "f12": "editor::GoToDefinition",
+      "cmd-alt-b": "editor::GoToImplementation",
+      "alt-f7": "editor::FindAllReferences",
+      "shift-f6": "editor::Rename"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+# Ghostty configuration
+
+# Font
+font-family = FiraCode Nerd Font
+font-size = 14
+
+# Theme (downloaded by install.sh into ~/.config/ghostty/themes/)
+theme = catppuccin-mocha.conf
+
+# Window
+background-opacity = 0.95
+cursor-style = bar
+
+# Behavior
+copy-on-select = true
+scrollback-limit = 100000
+mouse-hide-while-typing = true
+mouse-scroll-multiplier = 2
+
+# Keybinds (macOS-style, JetBrains-friendly)
+keybind = cmd+n=new_window
+keybind = cmd+t=new_tab
+keybind = cmd+d=new_split:right
+keybind = cmd+x=new_split:down
+keybind = cmd+shift+q=quit
+keybind = shift+enter=text:\n
