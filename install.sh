@@ -101,8 +101,11 @@ install_homebrew() {
 # ----------------------------------------------------------------------------
 install_brewfile() {
   step "Step 2 — Install packages from Brewfile"
-  brew bundle --file="$DOTFILES_DIR/Brewfile"
-  ok "Brewfile applied"
+  if brew bundle --file="$DOTFILES_DIR/Brewfile"; then
+    ok "Brewfile applied"
+  else
+    warn "Some Brewfile dependencies failed (already installed or unavailable)"
+  fi
 }
 
 # ----------------------------------------------------------------------------
