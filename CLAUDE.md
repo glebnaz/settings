@@ -19,8 +19,9 @@ settings/
 ├── install.sh        # 10-step idempotent installer (POSIX bash, set -euo pipefail)
 ├── Brewfile          # all CLI tools, casks, fonts
 ├── config/
-│   ├── zsh/.zshrc
+│   ├── zsh/{.zshrc,dev.zsh}
 │   ├── ghostty/config
+│   ├── zellij/layouts/dev.kdl
 │   └── zed/{settings,keymap,tasks}.json
 ├── README.md
 └── CLAUDE.md
@@ -40,6 +41,20 @@ settings/
   reuse what's there.
 - **Apple Silicon first.** Homebrew prefix is `/opt/homebrew`. Intel paths
   (`/usr/local`) are a fallback only.
+
+## Dev workflow (zellij + fzf + git worktree)
+
+`config/zsh/dev.zsh` defines three functions: `dev`, `devw`, `devw-rm`.
+They open projects in zellij sessions using the `dev` layout
+(`config/zellij/layouts/dev.kdl`): Claude 60% left | terminal + scratch
+40% right.
+
+- `.zshrc` sources `dev.zsh` via `[ -f ... ] && source` — safe on
+  machines that haven't run the latest `make install` (symlink missing →
+  file not loaded → nothing breaks).
+- `ZELLIJ_SOCKET_DIR` is set to `/tmp/zellij-$UID` to work around the
+  macOS `$TMPDIR` length eating into the Unix socket path limit.
+- `$DEV_ROOT` (default `~/Documents/work`) controls where projects live.
 
 ## What to do / not do
 

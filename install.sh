@@ -199,6 +199,10 @@ link_configs() {
 
   make_link "$DOTFILES_DIR/config/ghostty/config" "$HOME/.config/ghostty/config"
 
+  make_link "$DOTFILES_DIR/config/zsh/dev.zsh"            "$HOME/.config/zsh/dev.zsh"
+
+  make_link "$DOTFILES_DIR/config/zellij/layouts/dev.kdl" "$HOME/.config/zellij/layouts/dev.kdl"
+
   make_link "$DOTFILES_DIR/config/zed/settings.json" "$HOME/.config/zed/settings.json"
   make_link "$DOTFILES_DIR/config/zed/keymap.json"   "$HOME/.config/zed/keymap.json"
   make_link "$DOTFILES_DIR/config/zed/tasks.json"    "$HOME/.config/zed/tasks.json"

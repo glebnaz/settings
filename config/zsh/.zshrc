@@ -64,6 +64,12 @@ alias usedd='docker context use desktop-linux'
 alias useorb='docker context use orbstack'
 
 # ----------------------------------------------------------------------------
+# dev workflow (zellij + fzf + git worktree): dev / devw / devw-rm
+# ----------------------------------------------------------------------------
+export DEV_ROOT="$HOME/Documents/work"
+[ -f "$HOME/.config/zsh/dev.zsh" ] && source "$HOME/.config/zsh/dev.zsh"
+
+# ----------------------------------------------------------------------------
 # Tooling integrations
 # ----------------------------------------------------------------------------
 # zoxide

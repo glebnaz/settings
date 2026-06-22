@@ -26,6 +26,7 @@ backed up to `~/.dotfiles-backup/<timestamp>/` before being replaced.
 - `bat` (syntax-highlighted `cat`)
 - `thefuck` (correct the previous command)
 - `go`
+- `zellij` (terminal multiplexer for `dev` workflow)
 
 **Apps & fonts (Homebrew Casks)**
 
@@ -44,6 +45,8 @@ backed up to `~/.dotfiles-backup/<timestamp>/` before being replaced.
 - `~/.zshrc`
 - `~/.config/ghostty/config` + Catppuccin Mocha theme
 - `~/.config/zed/settings.json`, `keymap.json`, `tasks.json`
+- `~/.config/zsh/dev.zsh`
+- `~/.config/zellij/layouts/dev.kdl`
 
 **macOS defaults**
 
@@ -96,9 +99,13 @@ settings/
 ├── Brewfile                  # all brew deps
 ├── config/
 │   ├── zsh/
-│   │   └── .zshrc
+│   │   ├── .zshrc
+│   │   └── dev.zsh
 │   ├── ghostty/
 │   │   └── config
+│   ├── zellij/
+│   │   └── layouts/
+│   │       └── dev.kdl
 │   └── zed/
 │       ├── settings.json
 │       ├── keymap.json
@@ -106,6 +113,22 @@ settings/
 ├── CLAUDE.md                 # context for Claude Code
 └── README.md
 ```
+
+## Dev workflow (`dev` / `devw` / `devw-rm`)
+
+Three shell functions for project switching via zellij + fzf:
+
+| Command   | What it does                                                         |
+|-----------|----------------------------------------------------------------------|
+| `dev`     | Pick a project from `$DEV_ROOT`, open a zellij session with `dev` layout |
+| `devw`    | Same, but in a git worktree (`<repo>.worktrees/<branch>/`)           |
+| `devw-rm` | Remove a worktree and its zellij session                             |
+
+The `dev` layout: Claude 60% (left) | terminal 65% + scratch 35% (right).
+Detach from a session with `Ctrl-o d`.
+
+`$DEV_ROOT` defaults to `~/Documents/work`; override in your environment if
+your projects live elsewhere.
 
 ## Notes
 

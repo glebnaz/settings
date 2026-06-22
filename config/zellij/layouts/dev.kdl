@@ -1,0 +1,12 @@
+// claude (60%) | [ terminal / scratch ] (40%)
+layout {
+    pane split_direction="vertical" {
+        pane size="60%" name="claude" command="claude" {
+            focus true
+        }
+        pane split_direction="horizontal" size="40%" {
+            pane name="terminal" size="65%"
+            pane name="scratch"  size="35%"
+        }
+    }
+}
